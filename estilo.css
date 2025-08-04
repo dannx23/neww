@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #E5BBBD, #D9A0A0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.container, .galeria, .carta, .segredo {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.747);
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #A62121;
+  margin-bottom: 20px;
+}
+
+p, .mensagem {
+  font-size: 1.2em;
+  color: #6e3b3b;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #e21710;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+  background-color: #99004d;
+}
+
+.fotos {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fotos img {
+  width: 150px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#digitando {
+  border-right: 3px solid #cc3366;
+  white-space: pre-wrap;
+  overflow: hidden;
+  width: 0;
+   animation: typing 8s steps(370, end) forwards, blink 0.5s infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.segredo input[type="checkbox"] {
+  display: none;
+}
+
+.segredo label {
+  cursor: pointer;
+  background: #cc3366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.segredo .mensagem {
+  margin-top: 20px;
+  display: none;
+  color: #333;
+}
+
+.segredo input[type="checkbox"]:checked ~ .mensagem {
+  display: block;
+}
+
+
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta de Amor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="carta" id="digitando">
+    <p>Minha princesa,Hoje eu só queria te lembrar o quanto você é especial pra mim.Desde que você chegou, tudo ficou mais bonito, mais leve, mais cheio de sentido. Seu sorriso tem o poder de acalmar meu coração, e o seu jeito, mesmo nas pequenas coisas, me faz sentir que encontrei alguém raro.Você é meu lugar seguro, meu motivo de sorrir, meu melhor presente.Obrigado por existir.</p>
+    <script>
+
+      const carta = document.getElementById('digitando');
+      let index = 0;
+
+      function digitando(){
+        if(index<texto.length){
+        carta.textContent += texto.charAt(index);
+        index++;
+        setTimeout(digitar, 30);
+      }else{
+        carta.innerHTML+= '<span class="blinking-cursor"></span>';
+      }
+    }
+      digitar ();
+    </script>
+    <a href="index.html" class="botao">← Voltar</a>
+  </div>
+</body>
+</html>
